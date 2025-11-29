@@ -1,0 +1,28 @@
+{
+	"name": "react-dom-dialog",
+	"version": "0.0.1",
+	"scripts": {
+		"prepublishOnly": "npx tsc index.ts --lib esnext,dom --target esnext --declaration --skipLibCheck",
+		"test": "vitest run index.test.ts",
+		"test:coverage": "vitest run --coverage index.test.ts"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/tranvansang/react-dom-dialog.git"
+	},
+	"files": [
+		"index.js",
+		"index.d.ts"
+	],
+	"devDependencies": {
+		"@testing-library/react": "^16.3.0",
+		"@types/react": "^19.2.7",
+		"@types/react-dom": "^19.2.3",
+		"@vitest/coverage-v8": "^4.0.14",
+		"jsdom": "^27.2.0",
+		"react": "^19.2.0",
+		"react-dom": "^19.2.0",
+		"typescript": "^5.9.3",
+		"vitest": "^4.0.14"
+	}
+}
